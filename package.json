@@ -1,0 +1,45 @@
+{
+  "name": "burst-mem",
+  "version": "0.1.0",
+  "description": "A token-maxing memory experiment for AI agents: run memory subagents in parallel only to recall useful context.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "burstmem": "dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Agiek/burst-mem.git"
+  },
+  "keywords": [
+    "agent",
+    "memory",
+    "subagents",
+    "parallel",
+    "context"
+  ],
+  "license": "MIT",
+  "files": [
+    "dist/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.7.0"
+  }
+}

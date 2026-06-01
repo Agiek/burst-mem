@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "domains": [
+    {
+      "name": "debugging",
+      "description": "Operational notes and common failure modes",
+      "enabled": true
+    },
+    {
+      "name": "project",
+      "description": "Project-level facts, architecture, and decisions",
+      "enabled": true
+    }
+  ]
+}
